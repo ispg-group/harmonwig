@@ -37,7 +37,7 @@ jobs:
       - name: Set up uv
         uses: astral-sh/setup-uv@v7
         with:
-          version: 0.9.4
+          version: 0.12.1
           python-version: ${{ matrix.python-version }}
           activate-environment: true
 

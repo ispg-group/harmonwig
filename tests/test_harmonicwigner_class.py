@@ -19,12 +19,11 @@ def mock_h2o_molecule():
 @pytest.fixture
 def mock_h2o_frequencies():
     """Mock H2O vibrational frequencies in cm^-1"""
-    # Real vibrational frequencies for H2O
     return [
         3657.0,  # symmetric stretch
         3756.0,  # antisymmetric stretch
-        1595.0,
-    ]  # bending
+        1595.0,  # bending
+    ]
 
 
 @pytest.fixture

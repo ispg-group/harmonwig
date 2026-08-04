@@ -1,5 +1,5 @@
 [build-system]
-requires = ["uv_build>=0.9.0,<0.10.0"]
+requires = ["uv_build>=0.9.0,<0.13.0"]
 build-backend = "uv_build"
 
 [project]
@@ -16,7 +16,6 @@ classifiers = [
   "Development Status :: 1 - Planning",
   "Intended Audience :: Science/Research",
   "Intended Audience :: Developers",
-  "License :: OSI Approved :: MIT License",
   "Operating System :: OS Independent",
   "Programming Language :: Python",
   "Programming Language :: Python :: 3",
@@ -47,6 +46,7 @@ addopts = ["-ra", "--showlocals", "--strict-markers", "--strict-config"]
 xfail_strict = true
 filterwarnings = [
   "error",
+  'ignore:Setting the shape on a NumPy array has been deprecated in NumPy 2.5:DeprecationWarning:ase',
 ]
 log_cli_level = "INFO"
 testpaths = [
@@ -59,9 +59,6 @@ report.exclude_also = [
   '\.\.\.',
   'if typing.TYPE_CHECKING:',
 ]
-
-[tool.ruff]
-src = ["src"]
 
 [tool.uv]
 required-version = ">=0.9.0"
