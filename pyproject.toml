@@ -46,6 +46,7 @@ addopts = ["-ra", "--showlocals", "--strict-markers", "--strict-config"]
 xfail_strict = true
 filterwarnings = [
   "error",
+  'ignore:Setting the shape on a NumPy array has been deprecated in NumPy 2.5:DeprecationWarning:ase',
 ]
 log_cli_level = "INFO"
 testpaths = [
