@@ -1,7 +1,5 @@
 # harmonwig
 
-[![PyPI version][https://img.shields.io/pypi/v/harmonwig]][https://pypi.org/project/harmonwig/]
-
 Python package for Wigner sampling of harmonic vibrational wavefunction of
 molecules.
 
@@ -29,7 +27,7 @@ uv tool upgrade harmonwig
 
 ## Usage
 
-Harmonwig currently supports reading normal modes and frequency data from ORCA
+Harmonwig currently supports reading normal modes and frequency data from ORCA 5
 output files. To generate 500 hundred sampled geometries from output file
 `orca_freq.out` run:
 

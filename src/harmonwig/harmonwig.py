@@ -22,7 +22,7 @@ class HarmonicWigner:
         ase_molecule,
         frequencies,
         vibrations,
-        seed=16661,
+        seed,
         low_freq_thr=10.0,
     ):
         """

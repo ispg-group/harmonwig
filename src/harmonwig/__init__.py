@@ -1,5 +1,5 @@
 """
-Copyright (c) 2024 Daniel Hollas. All rights reserved.
+Copyright (c) 2026 Daniel Hollas. All rights reserved.
 
 harmonwig: Harmonic Wigner sampling from QM calculations.
 """
